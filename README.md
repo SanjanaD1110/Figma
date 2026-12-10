@@ -1,5 +1,5 @@
 # Ex08 Event Registration Web Application
-## Date:
+## Date:03/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -602,7 +602,8 @@ tailwind.css
 ```
 
 ## OUTPUT:
-<img width="1058" height="616" alt="figma" src="https://github.com/user-attachments/assets/40196c55-88b7-46c5-b7a2-aedf2c2c77b4" />
+<img width="1644" height="957" alt="image" src="https://github.com/user-attachments/assets/adfa128a-f905-4823-b351-c3b76142f8a5" />
+
 
 
 ## RESULT:
